@@ -9,7 +9,7 @@ Este diretório armazena as atividades e exercícios da disciplina de **Algoritm
 | Recurso | Tipo | Finalidade Principal |
 | :--- | :--- | :--- |
 | **Linguagem C** | Linguagem de Programação | Implementação prática dos algoritmos. |
-| **Code::Blocks** | IDE (Ambiente de Desenvolvimento) | Ferramenta escolhida e analisada para codificação. |
+| **Code:Visual Studio** | IDE (Ambiente de Desenvolvimento) | Ferramenta escolhida e analisada para codificação. |
 | **Estrutura Sequencial** | Conceito | Foco nas atividades de entrada, saída e operadores aritméticos. |
 
 ---
